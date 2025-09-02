@@ -3,6 +3,7 @@ import riddlesR from "./routers/riddlesR.js";
 import playersR from "./routers/playersR.js";
 import authR from "./routers/authR.js";
 import cookieParser from 'cookie-parser';
+import cors from 'cors';
 
 
 import {config} from "dotenv";
@@ -14,7 +15,7 @@ const app = express();
 // Middleware to parse cookies
 app.use(cookieParser());
 
-
+app.use(cors());
 app.use(express.json());
 
 
